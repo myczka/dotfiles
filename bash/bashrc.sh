@@ -20,8 +20,8 @@ case ":$PATH:" in
     *) export PATH="$DOTFILES_DIR/bin:$PATH" ;;
 esac
 
-. "$DOTFILES_DIR/bash/bash_functions"
-. "$DOTFILES_DIR/bash/bash_aliases"
+. "$DOTFILES_DIR/bash/bash_functions.sh"
+. "$DOTFILES_DIR/bash/bash_aliases.sh"
 
 # Default destination for the home command.
 #home="$HOME"
