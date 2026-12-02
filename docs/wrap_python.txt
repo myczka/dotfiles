@@ -1,0 +1,8 @@
+def print_w_wrap(msg):
+    increm = 0
+    for i, char in enumerate(msg):
+       print(char, end="")
+
+       if i//79 > increm and char == ' ':
+          print("")
+          increm += 1

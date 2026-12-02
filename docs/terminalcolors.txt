@@ -1,0 +1,2 @@
+Dark Green (background): #001D10
+Light Green (foreground): #00D482
