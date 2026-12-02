@@ -1,0 +1,71 @@
+Computer science is a vast field with multiple branches. But you ask a good question. Whatever area you want to work in, you need a strong foundation in the fundamentals.﻿
+
+Although many important concepts could be considered fundamental, here are three critical areas that come to mind, with specific examples:﻿
+
+1. Hardware and software fundamentals
+
+This area would include topics like:
+
+Hardware components (CPU, I/O, memory, etc.)
+Hardware architectures (Von Neumann, Harvard, instruction set)
+Types of programming languages (machine, assembly, high-level)
+Key software types (assembler, compiler, interpreter, etc.)
+2. Data structures and their properties
+
+You should definitely know the following:
+
+Arrays
+Linked lists
+Trees
+Stacks
+Queues
+Graphs
+Hash tables
+Heaps
+3. Algorithm complexity and design
+
+Look at:
+
+Complexity and correctness (asymptotic time complexity, recursive algorithm complexity, asymptotic space complexity)
+Algorithm design techniques (brute force, divide and conquer, dynamic programming, greedy, etc.)
+Key algorithm categories (sorting and searching, graph, shortest path)
+
+#1 A typical modern digital computer has only 4 types of hardware instructions (assembly language instructions) used for applications programming:
+
+1) It can move a number from one place to another place: memory locations and input/output.
+
+2) It can perform simple computations such as adding and multiplying numbers.
+
+3) It can do conditional jumps, and
+
+4) It can execute subroutine calls and returns.
+
+#2 High-Level Language took those 4 instructions and created 4 abstractions for programmers to use to code all software:
+
+1) Variables and more complex data structures are a useful abstraction for the numbers stored in memory locations. These are the data in data processing.
+
+2) Computational statements use variables that add, multiply, other computations and then store the result in another variable. These are called assignment statements which do all the computation in computer programs.
+
+3) Flow control logic uses the conditional jump instruction to implement loops, if-then, do-while, and switch-case statements using the variables. These allow programmers to create the flow control logic of computer programs, and finally
+
+4) Functions (subroutines) use the call – return instructions and the stack and take input variables and produce output variables and perform other useful work. Functions are the worker-bees of computer programs.
+
+#3 Object-Oriented Languages then created the object mechanism:
+
+Objects (created with the keyword: class or struct) replace modules and are used by modern programmers as their universal organizing mechanism.
+
+Objects are also used to define any type of data structure/variable which work as though they were native to the programming language.
+
+The object is the basic building block for all modern programmers. It's the LEGO of computer programming. Everything you code and use is an object or a method which become a member of an object.
+
+Discrete math -- you need to master all the concepts of sets, boolean logic, combinatorics, number theory, probability, algebra, etc. to have a strong foundation for computer science. Continuous math (calculus, etc.) is not very important I think :)
+
+Next that I can think of:
+
+
+The concept of states. This makes the understanding of states, state machine, state transitions, the whole concepts of stateful vs. stateless design, caching, cache coherence, persistence, soft states, etc. possible. A lot of my non-programmer friends don't understand this concept.
+The concept of instruction and the sequentiality of the processing of instructions. Some junior programmers I knew initially didn't understand that instructions are executed sequentially. (Processors don't really have to be sequential, but it's what the vast majority of processors are mostly supporting right now).
+Complexity of a piece of program (both runtime and space complexity). Need to deeply understand what O(1), O(N), O(N log N), etc. mean before understanding why certain algorithms / data structures are fundamentally (not just artificially / empirically) more performant than the others.
+Concepts around data. Input and output and intermediate forms, mutable vs. immutable, serialized vs. object form, object-oriented programming, canonical vs. derivative, representations (normalized vs. denormalized), eager vs. lazy loading, database concepts like ACID and BASE, encoding and decoding, encryption and decryption, compression and decompression, information security.
+Concepts around memory: virtual memory space, stack, heap, pointers, referents vs. references, allocation and deallocation, garbage collection, working set, paging to disk, etc.
+Concepts around processes: the running instance of code. Concepts: compilation, thread, process, statically loaded vs. dynamically loaded libraries, runtime vs. compile time errors, how the OS schedules processes and threads, etc.
